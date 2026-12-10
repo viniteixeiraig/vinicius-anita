@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d18">
+<title>Vinícius & Anita — Nossa história</title>
+<style>
+:root{--bg:#100d18;--panel:#191423;--pink:#f3a9c8;--soft:#d8bfd0;--muted:#9c8da2;--line:#34283b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#39213d 0%,#17111f 38%,var(--bg) 75%);color:#fff;font-family:Georgia,"Times New Roman",serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(1px 1px at 12% 18%,#fff 99%,transparent),radial-gradient(1px 1px at 77% 12%,#f6c9dc 99%,transparent),radial-gradient(1px 1px at 88% 67%,#fff 99%,transparent),radial-gradient(1px 1px at 23% 81%,#fff 99%,transparent),radial-gradient(1px 1px at 53% 44%,#f6c9dc 99%,transparent);background-size:310px 270px}
+.wrap{width:min(1040px,calc(100% - 36px));margin:auto;position:relative}
+header{text-align:center;padding:54px 0 28px}
+.eyebrow{font:11px/1.4 Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--pink)}
+h1{font-size:clamp(42px,8vw,76px);font-weight:400;letter-spacing:-.045em;margin:14px 0 8px}
+h1 span{color:var(--pink);font-style:italic}
+.subtitle{font-size:clamp(16px,2.5vw,20px);color:var(--soft);font-style:italic;margin:0}
+.heart{color:#f2a4c5;font-size:22px;margin:18px 0 0;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{transform:scale(1.2);text-shadow:0 0 20px #f2a4c5}}
+.timer-card{max-width:800px;margin:20px auto 0;padding:34px 24px 28px;border:1px solid #594052;border-radius:22px;background:linear-gradient(145deg,rgba(43,29,49,.9),rgba(20,16,29,.94));box-shadow:0 24px 70px #0007;text-align:center}
+.kicker{font:11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px auto 18px}
+.unit{padding:18px 8px 15px;border-radius:14px;background:#100d18;border:1px solid #392b40}
+.num{display:block;font:clamp(32px,6vw,54px)/1 Arial,sans-serif;letter-spacing:-.06em;color:#fff;font-variant-numeric:tabular-nums}
+.label{display:block;margin-top:10px;font:10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--pink)}
+.since{font:13px Arial,sans-serif;color:var(--soft);letter-spacing:.08em}
+section{padding:68px 0 10px}
+.section-head{text-align:center;margin-bottom:28px}
+h2{font-size:clamp(28px,5vw,40px);font-weight:400;margin:0 0 9px}
+.section-head p{font:14px Arial,sans-serif;color:var(--muted);margin:0}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:start}
+.polaroid{background:#f5eee8;padding:12px 12px 18px;color:#30232d;box-shadow:0 14px 30px #0008;transform:rotate(var(--tilt));transition:transform .25s,box-shadow .25s;position:relative}
+.polaroid:hover{transform:rotate(0) translateY(-7px);box-shadow:0 22px 38px #0009}
+.photo{height:245px;background:linear-gradient(135deg,#382b40,#76516a);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.placeholder{font:12px Arial,sans-serif;color:#ead7e2;text-align:center;padding:18px;line-height:1.6}
+.caption{text-align:center;font:italic 17px Georgia,serif;padding-top:14px;min-height:40px}
+.add-photo{display:block;margin:9px auto 0;font:11px Arial,sans-serif;color:#6e5367;text-decoration:underline;cursor:pointer}
+.add-photo input{display:none}
+.note{max-width:720px;margin:62px auto 70px;padding:30px 26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
+.note p{font-size:clamp(20px,3vw,27px);line-height:1.55;font-style:italic;color:#f4dce8;margin:0}
+.note .signature{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--pink);margin-top:18px}
+footer{text-align:center;padding:0 0 36px;color:var(--muted);font:11px Arial,sans-serif;letter-spacing:.08em}
+footer span{color:var(--pink)}
+@media(max-width:700px){header{padding-top:40px}.timer-card{padding:26px 14px}.timer{gap:7px}.unit{padding:16px 4px 13px}.label{font-size:8px;letter-spacing:.1em}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.photo{height:190px}.polaroid{padding:9px 9px 14px}.caption{font-size:15px}}
+@media(max-width:430px){.gallery{grid-template-columns:1fr;max-width:300px;margin:auto}.photo{height:260px}.timer{grid-template-columns:repeat(2,1fr);max-width:300px}.num{font-size:42px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+  <div class="eyebrow">Uma história chamada nós</div>
+  <h1>Vinícius <span>&</span> Anita</h1>
+  <p class="subtitle">Contando os dias em que nosso amor vive.</p>
+  <div class="heart" aria-hidden="true">♥</div>
+</header>
+<div class="timer-card" aria-live="polite">
+  <div class="kicker">Desde o nosso primeiro beijo</div>
+  <div class="timer">
+    <div class="unit"><span class="num" id="days">000</span><span class="label">Dias</span></div>
+    <div class="unit"><span class="num" id="hours">00</span><span class="label">Horas</span></div>
+    <div class="unit"><span class="num" id="minutes">00</span><span class="label">Minutos</span></div>
+    <div class="unit"><span class="num" id="seconds">00</span><span class="label">Segundos</span></div>
+  </div>
+  <div class="since">15 de agosto de 2026 · 00:00</div>
+</div>
+<section>
+  <div class="section-head">
+    <h2>Nossos pequenos grandes momentos</h2>
+    <p>Um cantinho para guardar lembranças que aquecem o coração.</p>
+  </div>
+  <div class="gallery">
+    <article class="polaroid" style="--tilt:-2deg">
+      <div class="photo" id="photo1"><div class="placeholder">Nossa primeira lembrança<br>Adicione uma foto aqui ♡</div></div>
+      <div class="caption" contenteditable="true" spellcheck="false">O começo de tudo</div>
+      <label class="add-photo">Adicionar foto <input type="file" accept="image/*" data-target="photo1"></label>
+    </article>
+    <article class="polaroid" style="--tilt:1.5deg">
+      <div class="photo" id="photo2"><div class="placeholder">Um momento só nosso<br>Adicione uma foto aqui ♡</div></div>
+      <div class="caption" contenteditable="true" spellcheck="false">Meu lugar favorito</div>
+      <label class="add-photo">Adicionar foto <input type="file" accept="image/*" data-target="photo2"></label>
+    </article>
+    <article class="polaroid" style="--tilt:-1deg">
+      <div class="photo" id="photo3"><div class="placeholder">Mais uma memória linda<br>Adicione uma foto aqui ♡</div></div>
+      <div class="caption" contenteditable="true" spellcheck="false">Que venham muitos outros</div>
+      <label class="add-photo">Adicionar foto <input type="file" accept="image/*" data-target="photo3"></label>
+    </article>
+  </div>
+</section>
+<div class="note">
+  <p>“Tem encontros que mudam tudo. O nosso foi o início de uma das partes mais bonitas da minha vida.”</p>
+  <div class="signature">Com amor, Vinícius ♡ Anita</div>
+</div>
+<footer>FEITO COM <span>♥</span> PARA VINÍCIUS & ANITA</footer>
+</main>
+<script>
+(() => {
+  // A contagem começa à meia-noite da data escolhida, no horário local do dispositivo.
+  const start = new Date(2026, 7, 15, 0, 0, 0);
+  const $ = id => document.getElementById(id);
+  const pad = n => String(n).padStart(2, '0');
+  function update() {
+    let diff = Date.now() - start.getTime();
+    if (diff < 0) {
+      $('days').textContent = '000';
+      $('hours').textContent = '00';
+      $('minutes').textContent = '00';
+      $('seconds').textContent = '00';
+      return;
+    }
+    const totalSeconds = Math.floor(diff / 1000);
+    $('days').textContent = String(Math.floor(totalSeconds / 86400)).padStart(3, '0');
+    $('hours').textContent = pad(Math.floor(totalSeconds % 86400 / 3600));
+    $('minutes').textContent = pad(Math.floor(totalSeconds % 3600 / 60));
+    $('seconds').textContent = pad(totalSeconds % 60);
+  }
+  update();
+  setInterval(update, 1000);
+  document.querySelectorAll('input[type=file][data-target]').forEach(input => {
+    input.addEventListener('change', event => {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      if (!file.type.startsWith('image/')) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const target = $(input.dataset.target);
+        target.innerHTML = '';
+        const img = document.createElement('img');
+        img.src = reader.result;
+        img.alt = 'Foto do casal';
+        target.appendChild(img);
+      };
+      reader.readAsDataURL(file);
+    });
+  });
+})();
+</script>
+</body>
+</html>
